@@ -1,0 +1,12 @@
+{
+  "version": "v1.0",
+  "game": "Batman Returns (USA)",
+  "patches": [
+    {
+      "xdelta": "BatmanReturns_KO_v1.0.xdelta",
+      "xdelta_hash": {"size": 42835, "md5": "083743329897116e461c80da3063b087", "sha1": "5ddea6190e1998ba11250d36a017aec25e5977cf", "sha256": "4449044ca357068c74f5df1a727473deaba49fb81e5f8dca383585a89779f995"},
+      "source": {"size": 1048576, "md5": "5ef8e1f3e88c86f149838c569a0c0328", "sha1": "087f414d51c999e25ced561fe21503c559d8050f", "sha256": "f8d5c51f74df33edc827fbf8df7aab70160770ab0a896db6e59438ad9208cc6e"},
+      "result": {"size": 2097152, "md5": "0b8d5b6c12f6723d60292a2527265a33", "sha1": "de83419acf472f5b25fb47e3232dd4bdd18bea67", "sha256": "1bcc23e258120c0c81ff1bd6bed26896e4f10fdd59130f2f4bd73cfa441921ee"}
+    }
+  ]
+}
