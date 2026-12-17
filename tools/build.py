@@ -293,6 +293,9 @@ def build():
             lbltile[ch] = 0x100 | nt; hf[nt * 16:nt * 16 + 16] = tile2bpp(hudstyle(mm, split=3)); nt += 1
     for t in range(nt, 0x2D): hf[t * 16:t * 16 + 16] = bytes(16)
     repoint(rom, 0x938570, store(sp, hf, hfh))
+    # 구역 전환(박쥐 마크) 뒤에는 80:DE96 이 93:8000 의 비압축 사본(0x570바이트)을 다시 올린다. 같은 타일로 맞춘다.
+    raw0 = gf2(0x938000); assert bytes(rom[raw0:raw0 + 0x570]) == bytes(load(rom, 0x938570)[0][:0x570])
+    rom[raw0:raw0 + 0x570] = hf[:0x570]
     hm, hh = load(rom, 0x938D04)
     for r, c0, c1, kr in ((2, 3, 12, '시험관'), (3, 4, 10, '배트맨'), (2, 18, 23, '점수')):
         attr = getw(hm, r, c0) & 0xFC00

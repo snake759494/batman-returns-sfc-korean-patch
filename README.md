@@ -14,7 +14,7 @@
 2. xdeltaUI 같은 도구로 xdelta를 적용합니다. (Patch = xdelta, Source File = 원본 롬, Output File = 새 파일명)
    - 명령줄:
      ```
-     xdelta3 -d -s "Batman Returns (USA).sfc" BatmanReturns_KO_v1.0.xdelta "Batman Returns (Korean).sfc"
+     xdelta3 -d -s "Batman Returns (USA).sfc" BatmanReturns_KO_v1.1.xdelta "Batman Returns (Korean).sfc"
      ```
 3. 만들어진 `.sfc` 를 에뮬레이터(Snes9x, bsnes, Mesen 등)에서 실행합니다. (롬이 2MB로 늘어납니다.)
 
@@ -23,11 +23,11 @@
 | 원본 롬 크기 | 1,048,576 바이트 |
 | 원본 롬 MD5 | `5ef8e1f3e88c86f149838c569a0c0328` |
 | 원본 롬 SHA-1 | `087f414d51c999e25ced561fe21503c559d8050f` |
-| xdelta 크기 | 42,835 바이트 |
-| xdelta SHA-256 | `4449044ca357068c74f5df1a727473deaba49fb81e5f8dca383585a89779f995` |
+| xdelta 크기 | 42,977 바이트 |
+| xdelta SHA-256 | `e3baf6fc880f5a44ff8793c062d62c483fc9b45d5b9a80c794282cf467d9cff0` |
 | 결과 롬 크기 | 2,097,152 바이트 |
-| 결과 롬 MD5 | `0b8d5b6c12f6723d60292a2527265a33` |
-| 결과 롬 SHA-256 | `1bcc23e258120c0c81ff1bd6bed26896e4f10fdd59130f2f4bd73cfa441921ee` |
+| 결과 롬 MD5 | `6e3d5ff6656f182e16e1c926d35c3cba` |
+| 결과 롬 SHA-256 | `07efb832421c99134b9e93303b840a3cad071636e89e463d567c8a2ed43602cb` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)** 은 쓰지 마세요. 새로 시작하세요.
@@ -45,7 +45,7 @@
 - 스태프 롤의 사람 이름
 
 ## 검증 범위
-에뮬레이터에서 타이틀·옵션, 오프닝 전체, 장면 1 진행과 HUD·적 이름표, 여러 구역(치트로 진입)의 장면 제목과 보스 이름표, 컷신, 게임 오버·계속하기, 엔딩 문장과 스태프 롤을 확인했습니다. 스테이지를 정상적으로 끝까지 클리어하는 흐름은 직접 확인하지 못했습니다. 문제를 발견하면 Issues에 알려 주세요.
+에뮬레이터에서 타이틀·옵션, 오프닝 전체, 장면 1 진행과 HUD·적 이름표, 여러 구역(치트로 진입)의 장면 제목과 보스 이름표, 컷신, 게임 오버·계속하기, 엔딩 문장과 스태프 롤을 확인했습니다. 구역 전환(박쥐 마크) 효과 뒤의 HUD는 치트로 모든 구역 번호에서 확인했습니다. 스테이지를 정상적으로 끝까지 클리어하는 흐름은 직접 확인하지 못했습니다. 문제를 발견하면 Issues에 알려 주세요.
 
 ## 스크린샷
 | | |
